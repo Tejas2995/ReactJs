@@ -1,0 +1,5 @@
+{
+  "name": "SwiftShop Explorer",
+  "description": "A modern e-commerce product explorer with global cart, category filtering, and real-time search.",
+  "requestFramePermissions": []
+}
